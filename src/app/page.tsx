@@ -42,7 +42,7 @@ export default function Home() {
         <h1 className="absolute left-[max(20px,calc(50%-588px))] top-92 font-serif text-[84px] font-bold italic leading-17.25 tracking-tighter text-[#FFD900]">
           <TypingAnimation typeSpeed={100}>all the</TypingAnimation>
           <br />
-          <TypingAnimation duration={150} cursorStyle="line">cities burned</TypingAnimation>
+          <TypingAnimation duration={175} cursorStyle="line">cities burned</TypingAnimation>
         </h1>
       </section>
 
@@ -97,7 +97,11 @@ export default function Home() {
                     width={350}
                     height={350}
                     sizes="(max-width: 767px) 90vw, 350px"
-                    className="mt-8 aspect-square w-full max-w-87.5 rounded-[10px] bg-blue object-cover"
+                    className="relative z-0 mt-8 aspect-square w-full
+                    max-w-87.5 rounded-[10px] bg-blue
+                    object-cover [transition:scale_450ms_cubic-bezier(.22,1,.36,1),rotate_550ms_cubic-bezier(.22,1,.36,1),z-index_0s_linear_450ms]
+                    hover:z-10 hover:scale-[1.2] hover:rotate-2 hover:[transition:scale_450ms_cubic-bezier(.22,1,.36,1),rotate_550ms_cubic-bezier(.22,1,.36,1)_90ms,z-index_0s]
+                    motion-reduce:transition-none motion-reduce:hover:scale-100 motion-reduce:hover:rotate-0"
                   />
                 </article>
               ))}
