@@ -36,7 +36,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       data-scroll-behavior="smooth"
       className={cn("antialiased", garamond.variable, jetBrainsMono.variable, handjet.variable, "font-sans", inter.variable)}
     >
-      <body>{children}</body>
+      <body>
+        <div className="mx-auto max-w-378">{children}</div>
+      </body>
     </html>
   );
 }

@@ -33,16 +33,16 @@ const contactLinks = [
 
 export default function Home() {
   return (
-    <main className="overflow-hidden bg-blue font-mono text-black">
+    <main className="overflow-hidden bg-blue font-mono text-[#01001A]">
       <section className="hero relative h-275 overflow-hidden bg-blue">
         <Image loading="eager" src="/img/main-background.avif" alt="" fill preload sizes="100vw" className="scale-[1.1] object-cover bg-blue opacity-80" />
         {/* // FADE: atas dan bawah layer Hero → Showcase, tanpa blur samping */}
         <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-[82.27%] h-149 bg-[linear-gradient(to_bottom,transparent_0%,#272098_18%,#272098_82%,transparent_100%)]" />
         <Navbar />
         <h1 className="absolute left-[max(20px,calc(50%-588px))] top-92 font-serif text-[84px] font-bold italic leading-17.25 tracking-tighter text-[#FFD900]">
-          <TypingAnimation typeSpeed={100}>all the</TypingAnimation>
+          <TypingAnimation className="leading-20" typeSpeed={100}>all the</TypingAnimation>
           <br />
-          <TypingAnimation duration={175} cursorStyle="line">cities burned</TypingAnimation>
+          <TypingAnimation className="leading-5" duration={175} cursorStyle="line">cities burned&nbsp;</TypingAnimation>
         </h1>
       </section>
 
@@ -66,7 +66,7 @@ export default function Home() {
         <ArchiveMarquee />
       </div>
 
-      <section id="gallery" aria-label="The archive" className="gallery relative mt-6 min-h-[2832px] rounded-[10px] bg-cream px-5 pb-15 pt-25.5">
+      <section id="gallery" aria-label="The archive" className="gallery relative mt-6 min-h-[2832px] rounded-[20px] bg-cream px-5 pb-15 pt-25.5">
         <div className="mx-auto max-w-295.5">
           <header className="flex flex-col items-start mx-5 gap-6 md:flex-row md:items-center md:gap-4">
             <Image src="/img/bdfm.png" alt="ATCB Pixel" width={75} height={72} />
@@ -100,8 +100,8 @@ export default function Home() {
                     className="relative z-0 mt-8 aspect-square w-full
                     max-w-87.5 rounded-[10px] bg-blue
                     object-cover [transition:scale_450ms_cubic-bezier(.22,1,.36,1),rotate_550ms_cubic-bezier(.22,1,.36,1),z-index_0s_linear_450ms]
-                    hover:z-10 hover:scale-[1.2] hover:rotate-2 hover:[transition:scale_450ms_cubic-bezier(.22,1,.36,1),rotate_550ms_cubic-bezier(.22,1,.36,1)_90ms,z-index_0s]
-                    motion-reduce:transition-none motion-reduce:hover:scale-100 motion-reduce:hover:rotate-0"
+                    [&:hover]:z-10 [&:hover]:scale-[1.15] [&:hover]:rotate-2 [&:hover]:[transition:scale_450ms_cubic-bezier(.22,1,.36,1),rotate_550ms_cubic-bezier(.22,1,.36,1)_90ms,z-index_0s]
+                    motion-reduce:transition-none motion-reduce:[&:hover]:scale-100 motion-reduce:[&:hover]:rotate-0"
                   />
                 </article>
               ))}
@@ -151,7 +151,7 @@ export default function Home() {
                       <div className="absolute inset-3 flex flex-col justify-end px-7 py-5 font-light h-20px leading-10 tracking-tighter">
 
                         <h1>All the cities burned</h1>
-                        <p>Luthfi Zulfan, October 2026</p>
+                        <p>October 2026</p>
                       </div>
                     </div>
                   }
@@ -159,7 +159,7 @@ export default function Home() {
               </div>
 
               <div className="">
-                <h3 className="mx-5 font-serif text-center text-[53px] font-normal leading-14.5 tracking-[-0.09em] md:text-justify">
+                <h3 className="mx-5 font-serif text-center text-[50px] font-normal leading-14.5 tracking-[-0.09em] md:text-justify">
                   <TextAnimation as="span" text="FOR THE FOREST," direction="up" viewport={{ once: true, amount: 1 }} classname="text-black" />
                   <br />
                   <TextAnimation as="span" text="FOR THE ANIMALS," direction="up" viewport={{ once: true, amount: 1 }} classname="text-black" />
@@ -219,7 +219,7 @@ export default function Home() {
                       <div aria-hidden="true" className="absolute inset-0" />
                       <div className="absolute inset-3 flex flex-col justify-end px-7 py-5 font-light h-20px leading-10 tracking-tighter">
                         <h1>All the cities burned</h1>
-                        <p>Luthfi Zulfan, August 2025</p>
+                        <p>August 2025</p>
                       </div>
                     </div>
                   }
@@ -227,12 +227,12 @@ export default function Home() {
               </div>
 
               <div className=" md:order-1">
-                <h3 className="mx-5 font-serif text-center text-[53px] font-normal leading-14.5 tracking-tighter md:text-right">
+                <h3 className="mx-5 font-serif text-center text-[50px] font-normal leading-14.5 tracking-tighter md:text-right">
                   <TextAnimation as="span" text="SALUS POPULI SUPREMA LEX ESTO" direction="up" viewport={{ once: true, amount: 1 }} classname="text-black" />
                 </h3>
 
                 <p className="mx-5 mt-11.25 text-justify text-[16px] font-light leading-5.5 tracking-tighter">
-                  in October 2026, <Highlighter action="highlight" color="#FFD900" animationDuration={1200}>
+                in October 2026, <Highlighter action="highlight" color="#FFD900" isView={true} animationDuration={3000}>
                       Minim quis voluptate
                     </Highlighter>{" "} sunt ullamco tempor et ea excepteur id. Magna Lorem eiusmod sit mollit consectetur incididunt. Consequat officia fugiat sint enim occaecat in eiusmod dolor sunt dolor ullamco mollit reprehenderit. Eu aute quis et nisi incididunt culpa ex labore aliquip fugiat nostrud cillum. Nisi elit ut qui culpa elit Lorem sit sint non in irure labore ut id. Dolore esse labore ut laboris in consectetur proident veniam ad deserunt velit mollit officia mollit. Amet magna eu ea.
                   <br />
@@ -245,13 +245,13 @@ export default function Home() {
               </div>
             </div>
 
-          <div className="mx-5 mt-38.25 flex items-center gap-8.75">
+        </div>
+        <div className="mx-15 mt-38.25 flex items-center gap-8.75">
 
-            <p className="whitespace-nowrap text-[16px] font-extrabold leading-5.5 tracking-tighter">
-              all the cities burned ‡
-            </p>
-          <hr className="flex-2 border-t border-black" />
-          </div>
+          <p className="whitespace-nowrap text-[16px] font-extrabold leading-5.5 tracking-tighter">
+            all the cities burned ‡
+          </p>
+        <hr className="flex-2 border-t border-[#01001A]" />
         </div>
       </section>
 
@@ -281,7 +281,7 @@ export default function Home() {
         <Image loading="lazy" decoding="async" src="/img/footer-bg.webp" alt="" fill sizes="100vw" className="object-cover" />
         {/* BLUR: tepi atas footer, sesuai node Figma 4464:3 */}
         <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 -top-22.5 h-49.75 bg-[linear-gradient(to_bottom,transparent_20%,#272098_25%,#272098_55%,transparent_100%)]" />
-        <div className="absolute bottom-11.25 left-12.5 text-white">
+        <div className="footer-credit absolute bottom-11.25 left-12.5 text-white">
           <Image src="/img/sticker.png" alt="" width={74} height={74} />
           <p className="mt-0 whitespace-pre-line text-[13.33px] font-light leading-4.75 tracking-tighter">
             {"ALL THE CITIES BURNED\nSTAND WITH PALESTINE · 2026"}

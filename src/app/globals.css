@@ -72,6 +72,10 @@ a.obsidian-discover-button:hover { text-decoration: none; }
 a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
 section[id], footer[id] { scroll-margin-top: 24px; }
 
+/* react-fast-marquee: overflow-x hidden membuat overflow-y jadi auto,
+   sehingga tinggi teks yang lebih besar dari line-height memunculkan scrollbar vertikal. */
+.rfm-marquee-container { overflow-y: hidden; }
+
 @media (max-width: 767px) {
   .hero { height: 85svh; min-height: 600px; }
   .hero h1 { top: 38%; left: 24px; font-size: clamp(60px, 11vw, 84px); line-height: .84; }
@@ -79,7 +83,7 @@ section[id], footer[id] { scroll-margin-top: 24px; }
   .gallery { min-height: 0; padding-top: 64px; }
   .gallery article { width: 100%; max-width: 350px; margin-inline: auto; }
   footer#about { height: 75svh; min-height: 500px; }
-  footer#about > div { left: 24px; bottom: 24px; }
+  footer#about .footer-credit { left: 24px; bottom: 24px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
