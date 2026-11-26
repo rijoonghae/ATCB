@@ -1,6 +1,6 @@
 import Image from "next/image";
-import ArchiveMarquee from "./archive-marquee";
-import Navbar from "./navbar";
+import ArchiveMarquee from "../components/block/archive-marquee";
+import Navbar from "../components/ui/navbar";
 import FlipCard from "@/components/ui/flipCard";
 import TextAnimation from "@/components/ui/scroll-text";
 import { Highlighter } from "@/components/ui/highlighter"
