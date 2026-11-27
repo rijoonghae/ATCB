@@ -20,7 +20,7 @@ const rows = [
   ],
   [
     { tag: "#4 TETTARES", title: "The Messenger", img: messenger, text: "They pass the story on, but never quite as they found it. A detail removed. A name forgotten." },
-    { tag: "#5 PENTE", title: "The Becoming", img: "becoming.png", text: "cillum est cupidatat id irure qui proident x proident cupidatat ea esse" },
+    { tag: "#5 PENTE", title: "The Becoming", img: "becoming.png", text: "cillum est cupidatat id irure qui proident x proident cupidatat ea esse call idoma aus ta" },
     { tag: "#6 EXI", title: "The Remaining", img: "remaining.png", text: "Everyone else moved on. They stayed not always by choice. There was still a life to live." },
   ],
 ];
@@ -34,6 +34,7 @@ const contactLinks = [
 export default function Home() {
   return (
     <main className="overflow-hidden bg-blue font-mono text-[#01001A]">
+      <div className="pointer-events-none fixed inset-x-0 top-0 z-40 h-32 backdrop-blur-md mask-[linear-gradient(to_bottom,black_0%,transparent_100%)]" />
       <section className="hero relative h-275 overflow-hidden bg-blue">
         <Image loading="eager" src="/img/main-background.avif" alt="" fill preload sizes="100vw" className="scale-[1.1] object-cover bg-blue opacity-80" />
         {/* // FADE: atas dan bawah layer Hero → Showcase, tanpa blur samping */}
@@ -75,7 +76,7 @@ export default function Home() {
                 THE CAUSES.
               </h2>
               <p className="mt-5.5 max-w-140 text-justify text-[19.2px] font-light leading-5.5 tracking-tighter md:ml-6">
-                These traits take shape around us—in what people do, what they accept, and what they leave unanswered. Each gives All the Cities Burned a reason to exist.
+                These traits take shape around us—in what people do, what they accept, and what they leave unanswered. Each gives <Highlighter action="underline">All the Cities Burned</Highlighter> a reason to exist.
               </p>
             </div>
           </header>
@@ -108,12 +109,17 @@ export default function Home() {
             </div>
           ))}
 
-          <p className="ml-11.25 mt-34 text-[16px] font-light italic leading-5.5 tracking-tighter">
-            THE AGENDA
-          </p>
+          <header className="mx-auto mt-35 flex max-w-140 flex-col items-center gap-8 text-center">
+            <h2 className="font-serif text-[44px] font-bold leading-none tracking-[-0.09em]">
+              THE AGENDA
+            </h2>
+            <p className="text-[19.2px] font-light leading-5.5 tracking-tighter">
+              These traits take shape around us—in what people do, what they accept, and what they leave unanswered. Each gives All the Cities Burned a reason to exist.
+            </p>
+          </header>
 
             {/* flipCard 1 */}
-            <div className="mt-50.25 grid max-w-280.75 items-start px-1 gap-x-17.5 gap-y-10 md:grid-cols-[510fr_543fr]">
+            <div className="mt-30 grid max-w-280.75 items-start px-1 gap-x-17.5 gap-y-10 md:grid-cols-[510fr_543fr]">
               <div className="relative aspect-510/721 w-full">
                 <FlipCard
                   width={510}
