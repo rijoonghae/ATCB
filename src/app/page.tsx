@@ -134,7 +134,7 @@ export default function Home() {
                   className="h-full! w-full!"
                   front={
                     <Image
-                      loading="lazy"
+                      loading="eager"
                       src="/img/for-the-people.webp"
                       alt="A hand raised, wrapped in red and blue, for the forest, for the animals, and for the people"
                       width={510}
@@ -202,7 +202,7 @@ export default function Home() {
                   className="h-full! w-full!"
                   front={
                     <Image
-                      loading="lazy"
+                      loading="eager"
                       src="/img/2025-artwork.webp"
                       alt="A hand raised, wrapped in red and blue, for the forest, for the animals, and for the people"
                       width={510}
@@ -215,7 +215,7 @@ export default function Home() {
                     <div className="relative h-full w-full">
                       <Image
                         src="/img/2025-artwork.webp"
-                        loading="lazy"
+                        loading="eager"
                         alt=""
                         width={510}
                         height={721}
@@ -252,7 +252,7 @@ export default function Home() {
             </div>
 
         </div>
-        <div className="mx-15 mt-38.25 flex items-center gap-8.75">
+        <div className="mx-5 md:mx-20 mt-38.25 flex items-center gap-8.75">
 
           <p className="whitespace-nowrap text-[16px] font-extrabold leading-5.5 tracking-tighter">
             all the cities burned ‡
